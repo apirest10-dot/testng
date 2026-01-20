@@ -1,16 +1,16 @@
 package jan20;
 
 public class Demo {
-public void add()
+public void division()
 {
-	System.out.println("Addition");
+	System.out.println("division");
 }
 public void sub()
 {
 	System.out.println("substraction");
 }
-public void division()
+public void division23()
 {
-	System.out.println("division");
+	System.out.println("division23");
 }
 }
