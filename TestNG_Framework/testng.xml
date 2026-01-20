@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Ranga">
+  <test thread-count="5" name="HTMLReport1">
+    <classes>
+      <class name="testCases.FirstTestNG"/>
+      
+    </classes>
+  </test> <!-- HTMLReport1 -->
+  <test thread-count="5" name="HTMLReport2">
+    <classes>
+      
+      <class name="testCases.SecondTestNG"/>
+    </classes>
+  </test> <!-- HTMLReport1 -->
+</suite> <!-- Ranga -->
